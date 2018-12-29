@@ -12,5 +12,11 @@ Its written in my english
 
 (i have dyslexia I have to live with it so do you if you read this git hub)
 
+now im thinking why am I doing this well It pay back time for all the guy who got me here.
+
+yes I could do Youtube did it but no
+
+So im doing to help me with my dyslexia _been told the more I read the beater I will read year right_
+
 
 
