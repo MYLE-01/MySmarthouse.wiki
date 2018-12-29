@@ -38,11 +38,15 @@ with the help of HA
 * red vcc 3+
 
 ![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/fantouch.jpg)
+
 with it hot glue in place had to take the old push switch on the inside
 
 ![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/FanTemp.jpg)
+
 the DHT11 on the back of the fan
+
 ![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/fanmotion.jpg)
+
 motion senser on the front
 
 I flash the wemos with tasmota 5.13 now has 6.2.1
