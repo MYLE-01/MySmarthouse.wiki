@@ -102,7 +102,9 @@ the automation look like this
       entity_id: light.garage       # WHAT ENTITY IS IT
     service: light.turn_off         # WHAT SHOULD I DO
 ```
-DONE when the Door
+DONE when the Door open and it Nite time the garage light come on Like it
+
+
 
 
 
