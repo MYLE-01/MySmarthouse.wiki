@@ -16,7 +16,9 @@ now im thinking why am I doing this well It pay back time for all the guy who go
 
 yes I could do Youtube did it but no
 
-So im doing to help me with my dyslexia _been told the more I read the beater I will read year right_
+So im doing to help me with my dyslexia
+
+ _been told the more I read the beater I will read year right_
 
 
 
