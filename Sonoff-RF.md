@@ -21,9 +21,13 @@ I see these
 ![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/RF-code.PNG)
 
 Codes
+
 {"RfReceived":{"Sync":13930,"Low":460,"High":1350,"Data":"100B0A","RfKey":"None"}}
+
 and
+
 {"RfReceived":{"Sync":14020,"Low":450,"High":1360,"Data":"100B0E","RfKey":"None"}}
+
 
 so it look like the Data is the one changing  
 
