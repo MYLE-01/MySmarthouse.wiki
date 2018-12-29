@@ -10,9 +10,15 @@ did a Backlog of
 Backlog SSID1 wifiname; Password1 itspassword; MqttHost 192.168.1.***; mqttuser mqttuser; mqttpassword itspassword; Hostname RF_Bridge; MqttClient RF_Bridge; Topic RF_Bridge; FriendlyName1 RF_Bridge; PowerRetain 1; module 25
 
 ```
+
+![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/RF_Bridge.PNG)
+
+
 got some of these
 
 ![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/DetectorSensor.PNG)
+
+_Home Security Wireless Door Window Detector Sensor for Golden Security GS-WDS07_
 
  I open the console
 move the closer taken it a way
