@@ -112,9 +112,55 @@ the automation look like this
       entity_id: light.garage       # WHAT ENTITY IS IT
     service: light.turn_off         # WHAT SHOULD I DO
 ```
-DONE when the Door open and it Nite time the garage light come on Like it
+DONE when the Side Door open and it Nite time the garage light come on 
+
+HA Know id the Garage MAIN door is open
+
+so I can add that Trigger to the above automation
+
+```
+  - entity_id: binary_sensor.garage_door
+    platform: state
+    to: 'on'
+    for:
+      seconds: 2   # the door moves in the WIND so only do it if open more than 2 secondes
+```
+
+Mark 2 yes could of added a new Automation but why not just add to what we have.
 
 
+```
+#=======================================================================
+#
+#=======================================================================
+- id: 'Garage Door Open Lights ON'
+  alias: Garage Door Open Lights ON
+  initial_state: true
+  trigger:
+  - entity_id: binary_sensor.garage_door
+    platform: state
+    to: 'on'
+    for:
+      seconds: 2
+  - entity_id: binary_sensor.garage_side_door
+    platform: state
+    to: 'on'
+  condition:
+  - condition: state
+    entity_id: sensor.day_night
+    state: Night
+  - condition: state
+    entity_id: light.garage
+    state: 'off'
+  action:
+  - data:
+      entity_id: light.garage
+    service: light.turn_on
+  - delay: 00:10:00
+  - data:
+      entity_id: light.garage
+    service: light.turn_off
+```
 
 
 
