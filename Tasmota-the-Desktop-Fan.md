@@ -7,4 +7,14 @@ with the help of HA
 
 ![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/RelayBoard.PNG)
 
+Yellow is the hot wire
+red = low speed
+black = high speed
+Blue is power on/off
+
 ![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/relayboard2.jpg)
+red vcc 5v form the Wemos
+black gound form wemos
+yellow D1 on the wemos relay1
+other yellow D8 on the wemos relay2
+
