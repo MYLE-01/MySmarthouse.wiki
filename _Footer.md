@@ -1,4 +1,4 @@
 <p align="center">
-MySmarthouse
+MySmarthouse <br/>
 MYLE (**M**aking **Y**our **L**ife **E**asy)
 </p>
