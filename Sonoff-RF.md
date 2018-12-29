@@ -81,6 +81,7 @@ make easy I want  it to say Night or Day
           {% if is_state('sun.sun', 'above_horizon') %} mdi:weather-sunny {% else %} mdi:weather-night {% endif %}
 ```
 look like this
+
 ![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/day-night.PNG)
 
 the automation look like this
@@ -114,7 +115,7 @@ the automation look like this
 ```
 DONE when the Side Door open and it Nite time the garage light come on 
 
-HA Know id the Garage MAIN door is open
+HA Know if the Garage MAIN door is open
 
 so I can add that Trigger to the above automation
 
