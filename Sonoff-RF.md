@@ -123,7 +123,7 @@ so I can add that Trigger to the above automation
     platform: state
     to: 'on'
     for:
-      seconds: 2   # the door moves in the WIND so only do it if open more than 2 secondes
+      seconds: 2   # the door moves in the WIND so only do it if open more than 2 seconds
 ```
 
 Mark 2 yes could of added a new Automation but why not just add to what we have.
@@ -141,7 +141,7 @@ Mark 2 yes could of added a new Automation but why not just add to what we have.
     platform: state
     to: 'on'
     for:
-      seconds: 2
+      seconds: 2   # the door moves in the WIND so only do it if open more than 2 seconds
   - entity_id: binary_sensor.garage_side_door
     platform: state
     to: 'on'
