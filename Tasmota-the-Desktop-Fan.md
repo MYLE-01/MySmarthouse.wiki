@@ -205,3 +205,115 @@ Put all the bits into a group
       - binary_sensor.office_motion
       - sensor.office_computer
 ```
+and i have ended up with this
+
+![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/group.png)
+
+And I powder it with one of these
+![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/powerit.PNG)
+
+AC tap into the Power line
+
+-Vo GND on the wemos
++Vo 5v on the wemos
+
+hope this turn the light on (fan) for someone else.
+
+OK Now it let put some Automation behind it
+
+As my office is dark I would like the Light to come on when I walk in
+
+```
+- id: Office Light On
+  alias: Office Light On
+  trigger:
+  - entity_id: binary_sensor.office_motion
+    platform: state
+    to: 'on'
+  condition:
+  - condition: state
+    entity_id: light.office_light
+    state: 'off'
+  action:
+  - data:
+      entity_id: light.office_light
+    service: light.turn_on
+```
+that fix it way cool walk in and light come on
+(bugger walk pass the door light come on) fan can see me turn fan a bit that fix it.
+
+now how can i get turn off the light when there no motion for x mins NO as my chair is in front of fan so motion can’t see and turn off light even if im there
+
+thinking “what about when computer goes off line” that it
+
+make a sensor
+
+```
+  - platform: command_line
+    name: "Office Computer"
+    command: ping -W 1 -c 1 IPADDRESS > /dev/null 2>&1 && echo success || echo fail
+    device_class: connectivity
+    payload_on: "success"
+    payload_off: "fail"
+    value_template: >-
+      {% if value is equalto "success" %}
+      On-Line
+      {% else %}
+      Off-Line
+      {% endif %}
+```
+have no idea how the above works found some on here and it does the job
+
+so now the automation
+
+```
+- id: Office
+  alias: 'Office '
+  trigger:
+  - entity_id: sensor.office_computer
+    platform: state
+    to: Off-Line
+  condition: []
+  action:
+  - data:
+      entity_id: light.office_light
+    service: light.turn_off
+  - data:
+      entity_id: switch.office_fan
+    service: switch.turn_off
+  - data:
+      entity_id: switch.office_fan_speed
+    service: switch.turn_off
+```
+mite as well turn the fan off if the computer offline
+
+way cool it works just got to remember to (window+L) Lock the computer walk way
+and after some time the light goes off. Think ill have to play around with computer
+to turn off when the computer is lock
+
+the cool thing about this its just keep growing and growing
+
+the bad part about is
+Yes I could just lean across and turn the fan on
+yes I could as i walk into the office turn light on/off
+nop HA does it for me know :slight_smile:
+**UPDATED**
+if someone walks into office it turn ON light nice
+But Want it to turn off if the computer is still offline
+so
+```
+- id: 'Office Light Off No Motion'
+  alias: Office Light Off No Motion
+  trigger:
+  - entity_id: binary_sensor.office_motion
+    platform: state
+    to: 'off'
+  condition:
+  - condition: state
+    entity_id: sensor.office_computer
+    state: Off-Line
+  action:
+  - data:
+      entity_id: light.office_light
+    service: light.turn_off
+```
