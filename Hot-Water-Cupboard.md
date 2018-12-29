@@ -2,4 +2,4 @@ getting Images
 
 Plz come back
 
-# Hall Light when cupboard Open
+# Hall Light when cupboard is Open
