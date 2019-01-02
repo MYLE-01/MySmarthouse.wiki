@@ -13,10 +13,15 @@ we to change the switchmode
 as we want to change switch1
 
 so we just type in "SWITCHMODE1 5" = Set switch mode to PUSHBUTTON (Normally 1, 0 = toggle, Hold = hold)
+
 now we need to change its Topic
+
 so type in "SwitchTopic 1" = Set MQTT switch topic to Topic
+
 and we also need to change the setoption32
+
 I want to hold the button for 2 sec and do its thing
+
 we just type in setoption32 2
 
 now my log say
