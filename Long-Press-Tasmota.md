@@ -72,7 +72,7 @@ in the sensor section
 ```
 note expire_after: this just expire the sensor value back to Unknown
 
-Now the FAN bit the Automation
+Now the fun bit the Automation
 
 ```
 - id: 'hold garge light'
@@ -87,3 +87,25 @@ Now the FAN bit the Automation
       entity_id: light.workshop
     service: light.toggle
 ```
+I also have a Lamp in to workshop I want that to come when then workshop light is on and its night time
+
+```
+- id: "Workshop Lamp On"
+  alias: 'Workshop Lamp On When workshop light and night'
+  initial_state: true
+  trigger:
+  - entity_id: light.workshop
+    platform: state
+    to: 'on'
+  condition:
+  - condition: state
+    entity_id: sensor.day_night
+    state: Night
+  action:
+  - data:
+      entity_id: light.workshop_lamp
+    service: light.turn_on
+```
+
+
+
