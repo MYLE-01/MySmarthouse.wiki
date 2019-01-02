@@ -106,6 +106,7 @@ I also have a Lamp in to workshop I want that to come when then workshop light i
       entity_id: light.workshop_lamp
     service: light.turn_on
 ```
+NOW when I long PRESS the garage light the workshop light toggle and then if it nite time the workshop lamp toggle also
 
 
 
