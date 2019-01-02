@@ -106,6 +106,27 @@ I also have a Lamp in to workshop I want that to come when then workshop light i
       entity_id: light.workshop_lamp
     service: light.turn_on
 ```
+
+```
+- id: Workshop Lamp Off
+  alias: 'Workshop Lamp Off When workshop light and night'
+  initial_state: true
+  trigger:
+  - entity_id: light.workshop
+    platform: state
+    to: 'off'
+  condition:
+  - condition: state
+    entity_id: sensor.day_night
+    state: Night
+  action:
+  - data:
+      entity_id: light.workshop_lamp
+    service: light.turn_off
+```
+I could used the light.toggle when I wrote this I did not know that
+it WORKS so don't fix what is not broken
+
 NOW when I long PRESS the garage light the workshop light toggle and then if it nite time the workshop lamp toggle also
 
 
