@@ -20,9 +20,9 @@ so type in "SwitchTopic 1" = Set MQTT switch topic to Topic
 
 and we also need to change the setoption32
 
-I want to hold the button for 2 sec and do its thing
+I want to hold the button for 4 sec and do its thing
 
-we just type in setoption32 2
+we just type in setoption32 4
 
 now my log say
 ```
