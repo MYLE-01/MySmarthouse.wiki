@@ -1,4 +1,4 @@
-My Garge Switch is a pushbutton
+My Garage Switch is a pushbutton
 its was I first thing I Tasmota so it only had 5.10.0b Had a Idea can I do a long Press and turn ON/OFF the workshop lights
 
 1st upload New verson of tasmota [Tasmota latest](https://github.com/arendst/Sonoff-Tasmota/releases/latest)
