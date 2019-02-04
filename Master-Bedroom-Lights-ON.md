@@ -43,6 +43,49 @@ binarysensor.yaml
 #
 #=======================================================================  
 ```
+light.yaml
+```
+#=======================================================================
+#
+#=======================================================================
+  - platform: mqtt
+    entity_id: "Bedroom"
+    name: "Master Bedroom"
+    state_topic: "stat/MasterLight/POWER"
+    command_topic: "cmnd/MasterLight/POWER1"
+    payload_on: "ON"
+    payload_off: "OFF"
+    optimistic: false
+    qos: 0
+    retain: true
+#=======================================================================
+#
+#=======================================================================
+  - platform: mqtt
+    name: "Her Side"
+    state_topic: "stat/herSide/POWER"
+    command_topic: "cmnd/herSide/POWER"
+    payload_on: "ON"
+    payload_off: "OFF"
+    optimistic: false
+    qos: 0
+    retain: true
+#=======================================================================
+#
+#=======================================================================
+  - platform: mqtt
+    name: "His Side"
+    state_topic: "stat/hisSide/POWER"
+    command_topic: "cmnd/hisSide/POWER"
+    payload_on: "ON"
+    payload_off: "OFF"
+    optimistic: false
+    qos: 0
+    retain: true
+#=======================================================================
+#
+#=======================================================================
+```
 
 
 ![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/master.PNG)
