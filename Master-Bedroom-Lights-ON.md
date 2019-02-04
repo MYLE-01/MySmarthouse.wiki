@@ -112,6 +112,90 @@ also need to see when we are pressing the HOLD
 ```
 note the "expire_after:" forget what happen after 1 sec
 
+now the FUN part
+```
+#=======================================================================
+#
+#=======================================================================
+- id: 'hold Master light off off'
+  alias: hold Master light off off
+  initial_state: true
+  trigger:
+  - entity_id: sensor.master_light
+    platform: state
+    to: 'HOLD'
+  condition:
+    condition: and
+    conditions:
+      - condition: state
+        entity_id: binary_sensor.in_bed_his_side
+        state: 'off'
+      - condition: state
+        entity_id: binary_sensor.in_bed_her_side
+        state: 'off'
+  action:
+  - data:
+      entity_id: light.her_side , light.his_side , light.master_bedroom 
+    service: light.toggle
+  - data:
+      entity_id: input_boolean.going_to_bed
+    service: input_boolean.turn_on
+
+#=======================================================================
+#
+#=======================================================================
+- id: 'hold Master light on off'
+  alias: hold Master light on off
+  initial_state: true
+  trigger:
+  - entity_id: sensor.master_light
+    platform: state
+    to: 'HOLD'
+  condition:
+    condition: and
+    conditions:
+      - condition: state
+        entity_id: binary_sensor.in_bed_his_side
+        state: 'on'
+      - condition: state
+        entity_id: binary_sensor.in_bed_her_side
+        state: 'off'
+  action:
+  - data:
+      entity_id: light.her_side 
+    service: light.toggle
+  - data:
+      entity_id: input_boolean.going_to_bed
+    service: input_boolean.turn_on
+
+#=======================================================================
+#
+#=======================================================================
+- id: 'hold Master light off on'
+  alias: hold Master light off on
+  initial_state: true
+  trigger:
+  - entity_id: sensor.master_light
+    platform: state
+    to: 'HOLD'
+  condition:
+    condition: and
+    conditions:
+      - condition: state
+        entity_id: binary_sensor.in_bed_his_side
+        state: 'off'
+      - condition: state
+        entity_id: binary_sensor.in_bed_her_side
+        state: 'on'
+  action:
+  - data:
+      entity_id: light.his_side
+    service: light.toggle
+  - data:
+      entity_id: input_boolean.going_to_bed
+    service: input_boolean.turn_on
+```
+
 ![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/master.PNG)
 
 
