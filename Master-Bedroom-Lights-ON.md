@@ -86,7 +86,31 @@ light.yaml
 #
 #=======================================================================
 ```
-
+also need to see when we are pressing the HOLD
+```
+#=======================================================================
+  - platform: mqtt
+    name: "herSide Light"
+    state_topic: "cmnd/herSide/POWER1"
+    qos: 1
+    expire_after: "1"
+    retain: true
+#=======================================================================
+  - platform: mqtt
+    name: "hisSide Light"
+    state_topic: "cmnd/hisSide/POWER1"
+    qos: 1
+    expire_after: "1"
+    retain: true
+#=======================================================================
+  - platform: mqtt
+    name: "master Light"
+    state_topic: "cmnd/MasterLight/POWER1"
+    qos: 1
+    expire_after: "1"
+    retain: true
+```
+note the "expire_after:" forget what happen after 1 sec
 
 ![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/master.PNG)
 
