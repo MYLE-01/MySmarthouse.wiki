@@ -6,8 +6,43 @@ Shopping List
 
 Flash the Sonoff with Tasmota
 
+wire one to the RX and the other to TX of the sonoff
 
+![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/Sonoff-master.PNG)
 
+set the the SwitchMode 2
+Turn on the SwitchTopic 1
+
+Check to see if I stand on then do I see any thing
+
+![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/log%20master.PNG)
+
+place under the mattress NOT to close to the side and about where you bum is ok
+
+binarysensor.yaml
+```
+#=======================================================================
+#
+#=======================================================================
+  - platform: mqtt
+    name: "In bed her side"
+    state_topic: "cmnd/bed/POWER2"
+    qos: 1
+    retain: true
+    device_class: motion 
+#=======================================================================
+#
+#=======================================================================
+  - platform: mqtt
+    name: "In bed his side"
+    state_topic: "cmnd/bed/POWER3"
+    qos: 1
+    retain: true
+    device_class: motion
+#=======================================================================
+#
+#=======================================================================  
+```
 
 
 ![](https://github.com/MYLE-01/MySmarthouse/blob/master/images/master.PNG)
